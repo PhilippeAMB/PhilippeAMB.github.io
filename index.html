@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="2wtIegqrKIqHPCvcbO9wxodZgkiEgeutMmZGWfC6hro" />
 <title>Philippe Ambrozy - Développement d'applications</title>
-<meta name="description" content="Philippe Ambrozy développe des applications et des jeux mobiles, dont Mines &amp; Drapeaux pour Android.">
+<meta name="description" content="Philippe Ambrozy développe des applications et des jeux mobiles, pour Android : Mines &amp; Drapeaux, La Réserve Pro, Explorateur Simple Pro et Plein Malin.">
 <link rel="icon" href="img/icone-512.png">
 <style>
   :root { --bg: #11141e; --card: #1c2133; --line: #2d3550; --text: #eef0f6; --muted: #a9b2c8; --accent: #7f93f0; --amber: #ffca28; }
@@ -30,6 +30,13 @@
   hr { border: 0; border-top: 1px solid var(--line); margin: 3.5rem 0 0; }
   footer { color: var(--muted); font-size: .9rem; padding: 2rem 0 3rem; }
   @media (max-width: 30rem) { dl { grid-template-columns: 1fr; } dd { margin-bottom: .6rem; } }
+  .boutons { display: flex; flex-wrap: wrap; gap: .75rem; }
+  .boutons button { display: flex; align-items: center; gap: .65rem; padding: .6rem 1rem .6rem .6rem; font: inherit; color: var(--text); background: var(--card); border: 2px solid var(--line); border-radius: .9rem; cursor: pointer; }
+  .boutons button img { border-radius: .6rem; }
+  .boutons button[aria-pressed="true"] { border-color: var(--accent); }
+  .choix .app { margin-top: 1.5rem; }
+  .app a.store { display: inline-block; margin-right: 1rem; padding: .5rem 1rem; border-radius: .6rem; background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 600; }
+  [hidden] { display: none !important; }
 </style>
 </head>
 <body>
@@ -41,21 +48,74 @@
     <p class="lead">Développement d'applications et de jeux mobiles, conçus pour être simples, soignés et respectueux de vos données.</p>
   </header>
 
+  <div class="choix">
+  <h2>Jeux</h2>
+  <div class="boutons">
+    <button type="button" data-app="mines-drapeaux" aria-pressed="false"><img src="img/mines-drapeaux/icone-512.png" alt="" width="48" height="48">Mines &amp; Drapeaux</button>
+  </div>
   <h2>Applications</h2>
-  <article class="app">
-    <img class="banner" src="img/presentation-fr.png" width="1024" height="500" alt="Plateau de jeu de Mines &amp; Drapeaux">
+  <div class="boutons">
+    <button type="button" data-app="la-reserve" aria-pressed="false"><img src="img/la-reserve/icone-512.png" alt="" width="48" height="48">La Réserve Pro</button>
+    <button type="button" data-app="explorateur-simple" aria-pressed="false"><img src="img/explorateur-simple/icone-512.png" alt="" width="48" height="48">Explorateur Simple Pro</button>
+    <button type="button" data-app="plein-malin" aria-pressed="false"><img src="img/plein-malin/icone-512.png" alt="" width="48" height="48">Plein Malin</button>
+  </div>
+  <article class="app" data-app="mines-drapeaux">
+    <img class="banner" src="img/mines-drapeaux/presentation-fr.png" width="1024" height="500" alt="Mines &amp; Drapeaux">
     <div class="body">
       <h3>Mines &amp; Drapeaux</h3>
-      <span class="status">Bientôt sur Google Play</span>
+      <span class="status">Gratuit sur Google Play</span>
       <p>Le démineur classique, revisité pour Android, disponible en six langues.</p>
       <ul>
         <li>Sans publicité et sans connexion</li>
         <li>Aucune permission demandée</li>
         <li>Animations, statistiques et plateaux personnalisés</li>
       </ul>
-      <a href="mines-drapeaux/">Politique de confidentialité</a>
+      <p><a class="store" href="https://play.google.com/store/apps/details?id=com.ambrozy.demineur">Voir sur Google Play</a> <a href="mines-drapeaux/">Politique de confidentialité</a></p>
     </div>
   </article>
+  <article class="app" data-app="la-reserve">
+    <img class="banner" src="img/la-reserve/presentation-fr.png" width="1024" height="500" alt="La Réserve Pro">
+    <div class="body">
+      <h3>La Réserve Pro</h3>
+      <span class="status">1,19 € sur Google Play</span>
+      <p>Le carnet de cave des amateurs de whisky, rhum, cognac, gin et autres spiritueux.</p>
+      <ul>
+        <li>Scan du code-barres</li>
+        <li>Liste « À acheter » et partage de bouteilles</li>
+        <li>Sans compte, sans publicité, sans pistage</li>
+      </ul>
+      <p><a class="store" href="https://play.google.com/store/apps/details?id=com.ambrozy.cave">Voir sur Google Play</a> <a href="la-reserve/">Politique de confidentialité</a></p>
+    </div>
+  </article>
+  <article class="app" data-app="explorateur-simple">
+    <img class="banner" src="img/explorateur-simple/presentation-fr.png" width="1024" height="500" alt="Explorateur Simple Pro">
+    <div class="body">
+      <h3>Explorateur Simple Pro</h3>
+      <span class="status">1,19 € sur Google Play</span>
+      <p>Un gestionnaire de fichiers clair et rapide.</p>
+      <ul>
+        <li>ZIP, corbeille et éditeur de texte</li>
+        <li>FTP, FTPS, SFTP et SMB, terminal</li>
+        <li>Sans publicité ni pistage</li>
+      </ul>
+      <p><a class="store" href="https://play.google.com/store/apps/details?id=com.ambrozy.explorateur">Voir sur Google Play</a> <a href="explorateur-simple/">Politique de confidentialité</a></p>
+    </div>
+  </article>
+  <article class="app" data-app="plein-malin">
+    <img class="banner" src="img/plein-malin/presentation-fr.png" width="1024" height="500" alt="Plein Malin">
+    <div class="body">
+      <h3>Plein Malin</h3>
+      <span class="status">Bientôt sur Google Play</span>
+      <p>Les prix des carburants autour de vous, à partir de données officielles. Application indépendante.</p>
+      <ul>
+        <li>France, Italie, Espagne, Portugal, Autriche, Slovénie</li>
+        <li>Favoris, alerte de baisse et widget</li>
+        <li>Gratuite, avec publicité</li>
+      </ul>
+      <p><a href="plein-malin/">Politique de confidentialité</a></p>
+    </div>
+  </article>
+</div>
 
   <h2>Contact</h2>
   <dl>
@@ -81,21 +141,74 @@
     <p class="lead">Mobile apps and games, designed to be simple, polished and respectful of your data.</p>
   </header>
 
+  <div class="choix">
+  <h2>Games</h2>
+  <div class="boutons">
+    <button type="button" data-app="mines-drapeaux" aria-pressed="false"><img src="img/mines-drapeaux/icone-512.png" alt="" width="48" height="48">Mines &amp; Flags</button>
+  </div>
   <h2>Apps</h2>
-  <article class="app">
-    <img class="banner" src="img/presentation-en.png" width="1024" height="500" alt="Mines &amp; Flags game board">
+  <div class="boutons">
+    <button type="button" data-app="la-reserve" aria-pressed="false"><img src="img/la-reserve/icone-512.png" alt="" width="48" height="48">La Réserve Pro</button>
+    <button type="button" data-app="explorateur-simple" aria-pressed="false"><img src="img/explorateur-simple/icone-512.png" alt="" width="48" height="48">Simple Explorer Pro</button>
+    <button type="button" data-app="plein-malin" aria-pressed="false"><img src="img/plein-malin/icone-512.png" alt="" width="48" height="48">Plein Malin</button>
+  </div>
+  <article class="app" data-app="mines-drapeaux">
+    <img class="banner" src="img/mines-drapeaux/presentation-en.png" width="1024" height="500" alt="Mines &amp; Flags">
     <div class="body">
       <h3>Mines &amp; Flags</h3>
-      <span class="status">Coming soon to Google Play</span>
+      <span class="status">Free on Google Play</span>
       <p>Classic minesweeper, reimagined for Android and available in six languages.</p>
       <ul>
         <li>No ads, works offline</li>
         <li>No permissions requested</li>
         <li>Animations, statistics and custom boards</li>
       </ul>
-      <a href="mines-drapeaux/">Privacy policy</a>
+      <p><a class="store" href="https://play.google.com/store/apps/details?id=com.ambrozy.demineur">View on Google Play</a> <a href="mines-drapeaux/">Privacy policy</a></p>
     </div>
   </article>
+  <article class="app" data-app="la-reserve">
+    <img class="banner" src="img/la-reserve/presentation-en.png" width="1024" height="500" alt="La Réserve Pro">
+    <div class="body">
+      <h3>La Réserve Pro</h3>
+      <span class="status">€1.19 on Google Play</span>
+      <p>A cellar notebook for whisky, rum, cognac, gin and other spirits.</p>
+      <ul>
+        <li>Barcode scanning</li>
+        <li>Wish list and bottle sharing</li>
+        <li>No account, no ads, no tracking</li>
+      </ul>
+      <p><a class="store" href="https://play.google.com/store/apps/details?id=com.ambrozy.cave">View on Google Play</a> <a href="la-reserve/">Privacy policy</a></p>
+    </div>
+  </article>
+  <article class="app" data-app="explorateur-simple">
+    <img class="banner" src="img/explorateur-simple/presentation-en.png" width="1024" height="500" alt="Simple Explorer Pro">
+    <div class="body">
+      <h3>Simple Explorer Pro</h3>
+      <span class="status">€1.19 on Google Play</span>
+      <p>A clear, fast file manager.</p>
+      <ul>
+        <li>ZIP, recycle bin and text editor</li>
+        <li>FTP, FTPS, SFTP and SMB, terminal</li>
+        <li>No ads, no tracking</li>
+      </ul>
+      <p><a class="store" href="https://play.google.com/store/apps/details?id=com.ambrozy.explorateur">View on Google Play</a> <a href="explorateur-simple/">Privacy policy</a></p>
+    </div>
+  </article>
+  <article class="app" data-app="plein-malin">
+    <img class="banner" src="img/plein-malin/presentation-en.png" width="1024" height="500" alt="Plein Malin">
+    <div class="body">
+      <h3>Plein Malin</h3>
+      <span class="status">Coming soon to Google Play</span>
+      <p>Fuel prices around you, from official open data. Independent app.</p>
+      <ul>
+        <li>France, Italy, Spain, Portugal, Austria, Slovenia</li>
+        <li>Favourites, price-drop alerts and widget</li>
+        <li>Free, with ads</li>
+      </ul>
+      <p><a href="plein-malin/">Privacy policy</a></p>
+    </div>
+  </article>
+</div>
 
   <h2>Contact</h2>
   <dl>
@@ -114,5 +227,16 @@
   <footer>© 2026 Philippe Ambrozy</footer>
 </div>
 
+<script>
+document.querySelectorAll('.choix').forEach(function (c) {
+  var b = c.querySelectorAll('button'), a = c.querySelectorAll('article');
+  function voir(id) {
+    b.forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.app === id); });
+    a.forEach(function (x) { x.hidden = x.dataset.app !== id; });
+  }
+  b.forEach(function (x) { x.addEventListener('click', function () { voir(x.dataset.app); }); });
+  voir(b[0].dataset.app);
+});
+</script>
 </body>
 </html>
