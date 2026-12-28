@@ -249,7 +249,7 @@ document.querySelectorAll('.choix').forEach(function (c) {
 document.querySelectorAll('.tel').forEach(function (e) {
   e.closest('details').addEventListener('toggle', function () {
     if (e.firstChild) return;
-    var n = ['4548', '5598', '7'].join('').split('').reverse().join('');
+    var n = ['1100', '3127', '9'].join('').split('').reverse().join('');
     var a = document.createElement('a');
     a.href = 'tel:+' + 33 + n;
     a.textContent = '+' + 33 + ' ' + n[0] + ' ' + n.slice(1).match(/../g).join(' ');
